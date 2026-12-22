@@ -36,6 +36,7 @@ o Snapmaker Orca grava num projeto novo) e põe por cima o que o autor mudou.
 | Parte do projeto | O que acontece |
 | --- | --- |
 | Peças, pintura de cores, placas, objetos, modificadores, ajustes por objeto | Copiados como estão |
+| Texto 3D criado pelo autor no Bambu Studio | Continua igual e abre na ferramenta de texto do Snapmaker Orca para editar |
 | Impressora | Snapmaker U1 (bico 0.2 / 0.4 / 0.6 / 0.8, igual ao do projeto) |
 | Perfil de processo | Perfil Standard da Snapmaker U1 com a altura de camada mais próxima da do autor |
 | Ajustes do autor (qualidade, paredes, preenchimento, suporte, topo/fundo, velocidades, costura…) | Aplicados por cima do perfil da Snapmaker U1 |
@@ -102,6 +103,7 @@ manifest.json            extensão (Chrome/Edge/Brave)
 content.js, injected.js  integração com o MakerWorld (herdado da extensão original)
 converter.js             etapas, diagnóstico e erros
 sn_engine.js             motor de conversão (sem DOM; roda no navegador e no Node)
+mw_text.js               texto 3D do Bambu Studio -> texto editável no fatiador
 sn_settings.js           configurações padrão
 options.*                página de configurações e conversão local
 assets/sn/               o que o Snapmaker Orca grava num projeto novo da Snapmaker U1

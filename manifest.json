@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "MakerWorld to Snapmaker U1 Pro",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Convert MakerWorld print profiles into Snapmaker Orca projects for the Snapmaker U1, right in your browser.",
   "icons": {
     "16": "assets/icons/icon16.png",
@@ -41,6 +41,7 @@
         "lib/jszip.min.js",
         "sn_settings.js",
         "u1_download_settings.js",
+        "mw_text.js",
         "sn_engine.js",
         "converter.js",
         "u1_error_report.js",
